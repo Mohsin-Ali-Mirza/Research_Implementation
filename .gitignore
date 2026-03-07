@@ -1,0 +1,24 @@
+# --- Python environment ---
+venv/
+.venv/
+env/
+bin/
+lib/
+
+# --- Byte-compiled / optimized / DLL files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Datasets (Massive files) ---
+imagenette2-320/
+
+# --- Experiment Tracking & IDEs ---
+wandb/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# --- Operating System ---
+.DS_Store
+Thumbs.db
